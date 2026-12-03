@@ -9,7 +9,7 @@ import os
 ENTRY = """Seven Days, Five Minutes: The Desk Reset
 One routine a day, at the time shown. Move gently; stop if anything hurts.
 
-Day 1 - Neck & shoulders, 9:30am: Roll shoulders back 10x, forward 10x. Ear to right shoulder, hold 15s; left, 15s. Chin tucks: pull chin back, hold 5s, 8x.
+Day 1 - Neck & shoulders, 9:30am: Roll shoulders back 10x, forward 10x. Ear to right shoulder, hold 15s; left, 15s. Chin tucks: pull chin straight back, hold 5s, 8x.
 Day 2 - Eyes, 11am: Look 6m away 20s, 6x. Blink slowly 10x. Palms over closed eyes, 30s.
 Day 3 - Back, after lunch: Seated twist right 20s; left 20s. Stand, hands on hips, gentle back bend 5s, 5x. Shoulder-blade squeeze 5s, 10x.
 Day 4 - Breathing, 3pm: In 4s, hold 4s, out 6s, 6 rounds. Drop shoulders on each exhale.
